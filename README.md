@@ -1,24 +1,14 @@
-# Pixel-Perfect Replica
+# CareerCompass AI
 
-Implement exactly the screenshot and nothing else
+A full-stack AI career guidance platform built with **React (TanStack Router)**, **FastAPI**, and **Neon PostgreSQL**.
 
-This project was built with [Lovable](https://lovable.dev).
+## Features
+- **Resume Analyzer:** Upload PDF/DOCX resumes to extract skills and calculate job match scores.
+- **Career Recommendations:** Discover matching tech roles based on your extracted skills.
+- **Learning Roadmap:** Step-by-step personalized roadmap to close skill gaps.
+- **Persistent Profile & History:** Synced with Neon PostgreSQL via FastAPI.
 
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/bd22c9d9-3e94-4fba-b212-1f04a5490d5f).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Tech Stack
+- **Frontend:** React, TypeScript, TanStack Router, Tailwind CSS
+- **Backend:** Python, FastAPI, SQLAlchemy, PyMuPDF, python-docx
+- **Database:** Neon PostgreSQL
