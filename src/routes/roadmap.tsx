@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { API_BASE_URL } from "../lib/api";
 import { Button, Card, Chip, ErrorText, PageHeader, Progress } from "@/components/ui-kit";
 import {
   getLatestAnalysis,

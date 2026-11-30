@@ -4,6 +4,7 @@ import { Upload, FileCheck2, GraduationCap, X, ThumbsUp, Wrench } from "lucide-r
 import { Button, Card, Chip, DemoBadge, ErrorText, PageHeader, ScoreRing } from "@/components/ui-kit";
 import { validateResumeFile } from "@/lib/mock-data";
 import { saveLatestAnalysis } from "@/lib/analysis-store";
+import { API_BASE_URL } from "../lib/api";
 
 interface EducationItem {
   degree: string;
